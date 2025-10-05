@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-MsvcUsersApplication<msvc-users> 8002",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.isela.springcloud.msvc_users.MsvcUsersApplication",
+            "projectName": "msvc-users",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+                        "vmArgs": "-Dserver.port=8002"
+
+        }
+,
+
+        {
+            "type": "java",
+            "name": "Spring Boot-MsvcUsersApplication<msvc-users>9001",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.isela.springcloud.msvc_users.MsvcUsersApplication",
+            "projectName": "msvc-users",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs": "-Dserver.port=9001"
+        }
+    ]
+}
